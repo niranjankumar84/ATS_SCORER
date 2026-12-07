@@ -1,0 +1,27 @@
+# Python & virtualenvs
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+backend/utils/.env
+.streamlit/secrets.toml
+!.streamlit/secrets.toml.example
+
+# Logs & local caches
+*.log
+backend/logs/
+.DS_Store
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+ml_model/finetuned-bert/model.safetensors

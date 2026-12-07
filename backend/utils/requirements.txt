@@ -1,0 +1,2 @@
+# Kept in sync with root requirements.txt for backward compatibility
+-r ../../requirements.txt
